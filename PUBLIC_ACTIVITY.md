@@ -1,6 +1,6 @@
 # Public contribution record
 
-As of **2026-12-27 (Bangkok, UTC+7)**. **91 merged · 4 open · 7 closed without merging** across **8 repositories**.
+As of **2026-12-28 (Bangkok, UTC+7)**. **92 merged · 4 open · 7 closed without merging** across **8 repositories**.
 
 All public pull requests authored by EpicHigh that GitHub search can discover in non-fork repositories outside the EpicHigh account are included. There is no project allowlist. Archived projects, documentation, translations, and older work are included. Fork repositories, personal repositories, and private activity are excluded. A PR sent from a fork to an original upstream repository still counts; the destination repository determines eligibility.
 
@@ -8,7 +8,7 @@ All public pull requests authored by EpicHigh that GitHub search can discover in
 
 | Repository | Primary language | Merged | Open | Closed, not merged |
 | --- | --- | ---: | ---: | ---: |
-| [javascript-tutorial/th.javascript.info](https://github.com/javascript-tutorial/th.javascript.info/pulls?q=is%3Apr+author%3AEpicHigh) | HTML | 83 | 0 | 4 |
+| [javascript-tutorial/th.javascript.info](https://github.com/javascript-tutorial/th.javascript.info/pulls?q=is%3Apr+author%3AEpicHigh) | HTML | 84 | 0 | 4 |
 | [freeCodeCamp/guide](https://github.com/freeCodeCamp/guide/pulls?q=is%3Apr+author%3AEpicHigh) | Not reported | 2 | 0 | 3 |
 | [nodejs/undici](https://github.com/nodejs/undici/pulls?q=is%3Apr+author%3AEpicHigh) | JavaScript | 2 | 0 | 0 |
 | [THE-EXISTING/dcen-landing-page](https://github.com/THE-EXISTING/dcen-landing-page/pulls?q=is%3Apr+author%3AEpicHigh) | JavaScript | 2 | 0 | 0 |
@@ -19,7 +19,7 @@ All public pull requests authored by EpicHigh that GitHub search can discover in
 
 ## Programming languages across merged PRs
 
-The donut uses **6 of 91 merged PRs**. The remaining 85 have a non-programming or unreported repository language and are excluded from its percentages.
+The donut uses **6 of 92 merged PRs**. The remaining 86 have a non-programming or unreported repository language and are excluded from its percentages.
 
 | Repository primary language | Merged PRs | Share |
 | --- | ---: | ---: |
@@ -30,6 +30,7 @@ The donut uses **6 of 91 merged PRs**. The remaining 85 have a non-programming o
 
 | Repository | Pull request | Status | Merged (UTC+7) |
 | --- | --- | --- | --- |
+| javascript-tutorial/th.javascript.info | [#205](https://github.com/javascript-tutorial/th.javascript.info/pull/205) | Merged | 2026-12-27 |
 | javascript-tutorial/th.javascript.info | [#204](https://github.com/javascript-tutorial/th.javascript.info/pull/204) | Merged | 2026-04-18 |
 | javascript-tutorial/th.javascript.info | [#203](https://github.com/javascript-tutorial/th.javascript.info/pull/203) | Merged | 2026-04-14 |
 | javascript-tutorial/th.javascript.info | [#202](https://github.com/javascript-tutorial/th.javascript.info/pull/202) | Merged | 2026-04-05 |

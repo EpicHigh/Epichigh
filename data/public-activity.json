@@ -1,6 +1,6 @@
 {
   "username": "EpicHigh",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "projects": [
     {
       "repository": "javascript-tutorial/th.javascript.info",
@@ -616,6 +616,13 @@
           "state": "merged",
           "created_at": "2026-04-18T05:38:19Z",
           "merged_at": "2026-04-18T05:40:19Z"
+        },
+        {
+          "number": 205,
+          "url": "https://github.com/javascript-tutorial/th.javascript.info/pull/205",
+          "state": "merged",
+          "created_at": "2026-12-27T16:28:31Z",
+          "merged_at": "2026-12-27T16:29:12Z"
         }
       ]
     },
