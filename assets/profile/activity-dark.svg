@@ -4,18 +4,18 @@
 <rect width="1000" height="608" rx="16" fill="#152128"/>
 <text x="36.00" y="42.00" font-size="27" font-weight="700" text-anchor="start" fill="#f3f0e7" class="">Public contributions</text>
 <text x="36.00" y="73.00" font-size="18" font-weight="400" text-anchor="start" fill="#b0bdc2" class="">Public PRs · Fork repositories excluded</text>
-<text x="964.00" y="42.00" font-size="13" font-weight="400" text-anchor="end" fill="#b0bdc2" class="mono">AS OF 31 DEC 2026</text>
-<text x="36.00" y="164.00" font-size="40" font-weight="700" text-anchor="start" fill="#ff986f" class="">92</text>
+<text x="964.00" y="42.00" font-size="13" font-weight="400" text-anchor="end" fill="#b0bdc2" class="mono">AS OF 01 JAN 2027</text>
+<text x="36.00" y="164.00" font-size="40" font-weight="700" text-anchor="start" fill="#ff986f" class="">93</text>
 <text x="36.00" y="195.00" font-size="16" font-weight="400" text-anchor="start" fill="#b0bdc2" class="mono">MERGED PRS</text>
 <text x="186.00" y="164.00" font-size="40" font-weight="700" text-anchor="start" fill="#f3f0e7" class="">4</text>
 <text x="186.00" y="195.00" font-size="16" font-weight="400" text-anchor="start" fill="#b0bdc2" class="mono">OPEN PRS</text>
 <text x="336.00" y="164.00" font-size="40" font-weight="700" text-anchor="start" fill="#f3f0e7" class="">8</text>
 <text x="336.00" y="195.00" font-size="16" font-weight="400" text-anchor="start" fill="#b0bdc2" class="mono">REPOS</text>
 <path d="M36.00 222.00L468.00 222.00" stroke="#3d4b51" stroke-width="1.5" fill="none" stroke-dasharray="none"/>
-<text x="36.00" y="266.00" font-size="23" font-weight="650" text-anchor="start" fill="#f3f0e7" class="">103 public pull requests</text>
-<rect x="36.00" y="288.00" width="385.86" height="18" fill="#ff986f" stroke="#ff986f"/>
-<rect x="421.86" y="288.00" width="16.78" height="18" fill="#1b2d36" stroke="#b0bdc2"/>
-<rect x="438.64" y="288.00" width="29.36" height="18" fill="#b0bdc2" stroke="#b0bdc2"/>
+<text x="36.00" y="266.00" font-size="23" font-weight="650" text-anchor="start" fill="#f3f0e7" class="">104 public pull requests</text>
+<rect x="36.00" y="288.00" width="386.31" height="18" fill="#ff986f" stroke="#ff986f"/>
+<rect x="422.31" y="288.00" width="16.62" height="18" fill="#1b2d36" stroke="#b0bdc2"/>
+<rect x="438.92" y="288.00" width="29.08" height="18" fill="#b0bdc2" stroke="#b0bdc2"/>
 <text x="36.00" y="338.00" font-size="18" font-weight="400" text-anchor="start" fill="#b0bdc2" class="">7 closed without merging</text>
 <text x="36.00" y="420.00" font-size="18" font-weight="400" text-anchor="start" fill="#b0bdc2" class="">All discovered public repositories owned</text>
 <text x="36.00" y="442.50" font-size="18" font-weight="400" text-anchor="start" fill="#b0bdc2" class="">by others are included, except forks.</text>
@@ -23,20 +23,20 @@
 <text x="36.00" y="528.50" font-size="18" font-weight="400" text-anchor="start" fill="#b0bdc2" class="">not measure impact or skill.</text>
 <text x="550.00" y="130.00" font-size="24" font-weight="650" text-anchor="start" fill="#f3f0e7" class="">Recent merges</text>
 <circle cx="556.00" cy="172.00" r="4.00" fill="#ff986f" stroke="none" stroke-width="1.5" stroke-dasharray="none"/>
-<text x="572.00" y="175.00" font-size="15" font-weight="400" text-anchor="start" fill="#b0bdc2" class="mono">27 Dec 2026 · #205</text>
+<text x="572.00" y="175.00" font-size="15" font-weight="400" text-anchor="start" fill="#b0bdc2" class="mono">31 Dec 2026 · #206</text>
 <text x="572.00" y="204.00" font-size="18" font-weight="600" text-anchor="start" fill="#f3f0e7" class="">javascript-tutorial/</text>
 <text x="572.00" y="226.50" font-size="18" font-weight="600" text-anchor="start" fill="#f3f0e7" class="">th.javascript.info</text>
 <circle cx="556.00" cy="256.00" r="4.00" fill="#ff986f" stroke="none" stroke-width="1.5" stroke-dasharray="none"/>
-<text x="572.00" y="259.00" font-size="15" font-weight="400" text-anchor="start" fill="#b0bdc2" class="mono">06 Nov 2026 · #6170</text>
-<text x="572.00" y="288.00" font-size="18" font-weight="600" text-anchor="start" fill="#f3f0e7" class="">nodejs/ undici</text>
+<text x="572.00" y="259.00" font-size="15" font-weight="400" text-anchor="start" fill="#b0bdc2" class="mono">27 Dec 2026 · #205</text>
+<text x="572.00" y="288.00" font-size="18" font-weight="600" text-anchor="start" fill="#f3f0e7" class="">javascript-tutorial/</text>
+<text x="572.00" y="310.50" font-size="18" font-weight="600" text-anchor="start" fill="#f3f0e7" class="">th.javascript.info</text>
 <circle cx="556.00" cy="340.00" r="4.00" fill="#ff986f" stroke="none" stroke-width="1.5" stroke-dasharray="none"/>
-<text x="572.00" y="343.00" font-size="15" font-weight="400" text-anchor="start" fill="#b0bdc2" class="mono">29 Oct 2026 · #6090</text>
+<text x="572.00" y="343.00" font-size="15" font-weight="400" text-anchor="start" fill="#b0bdc2" class="mono">06 Nov 2026 · #6170</text>
 <text x="572.00" y="372.00" font-size="18" font-weight="600" text-anchor="start" fill="#f3f0e7" class="">nodejs/ undici</text>
 <circle cx="556.00" cy="424.00" r="4.00" fill="#ff986f" stroke="none" stroke-width="1.5" stroke-dasharray="none"/>
-<text x="572.00" y="427.00" font-size="15" font-weight="400" text-anchor="start" fill="#b0bdc2" class="mono">18 Oct 2026 · #2456</text>
-<text x="572.00" y="456.00" font-size="18" font-weight="600" text-anchor="start" fill="#f3f0e7" class="">qax-os/ excelize</text>
+<text x="572.00" y="427.00" font-size="15" font-weight="400" text-anchor="start" fill="#b0bdc2" class="mono">29 Oct 2026 · #6090</text>
+<text x="572.00" y="456.00" font-size="18" font-weight="600" text-anchor="start" fill="#f3f0e7" class="">nodejs/ undici</text>
 <circle cx="556.00" cy="508.00" r="4.00" fill="#ff986f" stroke="none" stroke-width="1.5" stroke-dasharray="none"/>
-<text x="572.00" y="511.00" font-size="15" font-weight="400" text-anchor="start" fill="#b0bdc2" class="mono">18 Apr 2026 · #204</text>
-<text x="572.00" y="540.00" font-size="18" font-weight="600" text-anchor="start" fill="#f3f0e7" class="">javascript-tutorial/</text>
-<text x="572.00" y="562.50" font-size="18" font-weight="600" text-anchor="start" fill="#f3f0e7" class="">th.javascript.info</text>
+<text x="572.00" y="511.00" font-size="15" font-weight="400" text-anchor="start" fill="#b0bdc2" class="mono">18 Oct 2026 · #2456</text>
+<text x="572.00" y="540.00" font-size="18" font-weight="600" text-anchor="start" fill="#f3f0e7" class="">qax-os/ excelize</text>
 </svg>
